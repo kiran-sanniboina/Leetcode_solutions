@@ -214,6 +214,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -463,4 +464,8 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/1267-count-servers-that-communicate) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kiran-sanniboina/Leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
